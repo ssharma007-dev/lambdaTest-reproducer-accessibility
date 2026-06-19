@@ -1,0 +1,19 @@
+{
+  "name": "accessibility-uikit-ios-realdevice-wdio",
+  "version": "1.0.0",
+  "description": "Accessibility font-size tests for iOS UIKit app on LambdaTest Real Device — WebdriverIO + Appium",
+  "type": "module",
+  "scripts": {
+    "test:lambdatest": "wdio run ./wdio.lambdatest.conf.js --spec ./test/specs/accessibility-normal-font.spec.js && wdio run ./wdio.lambdatest.conf.js --spec ./test/specs/accessibility-large-font.spec.js",
+    "test:perfecto":   "wdio run ./wdio.perfecto.conf.js --spec ./test/specs/accessibility-normal-font.spec.js && wdio run ./wdio.perfecto.conf.js --spec ./test/specs/accessibility-large-font.spec.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0"
+  }
+}
